@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tampon9.github.io/rabota2281337/sitemap.xml

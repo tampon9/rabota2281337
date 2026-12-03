@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заявка на ремонт ноутбука</title>
+<meta name="description" content="Оставьте заявку на ремонт ноутбука в Новосибирске.">
+<link rel="stylesheet" href="style.css">
+<!-- Google Analytics (замените G-XXXXXXXXXX) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+<!-- Яндекс Метрика (замените XXXXXXXX на номер счётчика) -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+ym(XXXXXXXX, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/XXXXXXXX" style="position:absolute;left:-9999px;" alt=""></div></noscript>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">Ремонт ноутбуков НСК</a>
+<nav><a href="index.html">Главная</a><a href="services.html">Услуги</a><a href="prices.html">Цены</a><a href="order.html">Заявка</a></nav></div></header>
+<main class="wrap">
+<h1>Заявка на ремонт</h1>
+<form id="f" onsubmit="event.preventDefault();document.getElementById('ok').hidden=false;">
+<label>Имя<input name="name" required></label>
+<label>Телефон<input name="phone" type="tel" required></label>
+<label>Модель ноутбука<input name="model"></label>
+<label>Что случилось<textarea name="problem" rows="4"></textarea></label>
+<button class="btn" type="submit">Отправить</button></form>
+<p id="ok" hidden>Спасибо! Это учебный сайт, заявка никуда не отправляется.</p>
+</main>
+<footer><div class="wrap">Новосибирск · <a href="tel:+73831234567">+7 (383) 123-45-67</a> · <a href="mailto:info@laptop-nsk.example">info@laptop-nsk.example</a> ·
+<a href="https://2gis.ru/novosibirsk" target="_blank" rel="noopener">Мы на карте</a> · <a href="https://vk.com" target="_blank" rel="noopener">ВКонтакте</a></div></footer>
+</body>
+</html>
